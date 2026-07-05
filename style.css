@@ -1,0 +1,195 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f7f3ee;
+  color: #2b2320;
+  line-height: 1.5;
+}
+
+.site-header {
+  background-color: #6b3f2a;
+  color: #ffffff;
+  padding: 2rem 1.5rem 1.5rem;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.site-header p {
+  margin: 0 auto 1rem;
+  max-width: 640px;
+  color: #f3e6da;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 6px;
+}
+
+.site-nav a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+section, .form-actions {
+  background-color: #ffffff;
+  border: 1px solid #e2d6c8;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+}
+
+h2, h3 {
+  margin-top: 0;
+  color: #6b3f2a;
+}
+
+.insight-card .insight-note {
+  color: #5a4c3f;
+  font-style: italic;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.pricing-grid .full-width-note {
+  grid-column: 1 / -1;
+  font-style: italic;
+  color: #5a4c3f;
+}
+
+.price-figure {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #b5541e;
+  margin: 0.25rem 0 0;
+}
+
+.receipt-card {
+  background-color: #f7f3ee;
+  border: 1px dashed #b5541e;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  font-size: 1.05rem;
+}
+
+.order-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-row label {
+  font-weight: 600;
+}
+
+.form-row select {
+  padding: 0.5rem;
+  border: 1px solid #cbb9a6;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.drink-size-group {
+  border: 1px solid #cbb9a6;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+}
+
+.drink-size-group legend {
+  font-weight: 600;
+  padding: 0 0.4rem;
+}
+
+.drink-size-group label {
+  margin-right: 1.25rem;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.form-actions button {
+  background-color: #b5541e;
+  color: #ffffff;
+  border: none;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.form-actions button:hover {
+  background-color: #963f10;
+}
+
+.form-actions a {
+  color: #6b3f2a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.form-actions a:hover {
+  text-decoration: underline;
+}
+
+.checklist-card ul,
+.behind-scenes-card ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.checklist-card li,
+.behind-scenes-card li {
+  margin-bottom: 0.4rem;
+}
+
+.snapshot-card p,
+.progress-card p,
+.price-summary-card p {
+  margin: 0.3rem 0;
+}
+
+@media (max-width: 480px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+}
